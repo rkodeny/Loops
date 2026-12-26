@@ -1,0 +1,5 @@
+Mission 1: player minimum 10, robot minimum 10; frozen Q 360/360, random 89/360, Q mean decisions 10.0
+Mission 2: player minimum 10, robot minimum 14; frozen Q 360/360, random 26/360, Q mean decisions 14.0
+Mission 3: player minimum 10, robot minimum 28; frozen Q 360/360, random 0/360, Q mean decisions 28.0
+Mission 4: player minimum 14, robot minimum 18; frozen Q 360/360, random 6/360, Q mean decisions 18.0
+PASS: dimensions, reachability, required gate dependencies, frozen-policy isolation and seeded learning comparison.
